@@ -25,8 +25,3 @@ B.Sc. IT Academic Project
 
 ## Developer
 Vishvam Oad
-
-## Future Improvements
-- Improve application security
-- Add detailed reports
-- Improve user interface
