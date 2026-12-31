@@ -22,7 +22,7 @@ A desktop-based Hotel Management System developed using C# Windows Forms and SQL
 
 ## Application Screenshots
 ### 1. Login Page
-![Login Page](Screenshots/C:\C# project\HOTEL MANAGEMENT SYSTEM\Screenshots))
+![Login Page](Screenshots/Login.png))
 
 ## How to Run
 1. Install Visual Studio with C# Windows Forms support.
