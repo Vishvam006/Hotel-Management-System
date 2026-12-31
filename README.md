@@ -1,59 +1,26 @@
+# HMS Database Documentation
 
-# Hotel Management System
+This folder contains the SQL table structure documentation for the Hotel Management System.
 
-## About the Project
-A desktop-based Hotel Management System developed using C# Windows Forms and SQL Server LocalDB.
+## Database Information
+- **Database:** HMS
+- **Database Type:** SQL Server LocalDB
+- **Development Environment:** Visual Studio 2013
 
-## Technologies Used
-- C#
-- Windows Forms
-- SQL Server LocalDB
-- ADO.NET
-- Visual Studio 2013
+## Database Tables
 
-## Main Features
-- User Login and Authentication
-- Room Management
-- Customer Management
-- Reservation Management
-- Check-in Management
-- Check-out Management
-- Dashboard and Revenue Overview
+| SQL File | Table Name |
+|---|---|
+| Check-In.sql | CheckIn |
+| Check-Out.sql | CheckOut |
+| Customer.sql | Customer1 |
+| Login.sql | LogIn |
+| New.sql | New |
+| Reservation.sql | Reservation |
+| Reset.sql | Reset |
+| Room1.sql | Room1 |
 
-## Application Screenshots
+## Purpose
+These SQL files document the database table structures used in the Hotel Management System.
 
-### 1. Login Page
-![Login Page](Login.png)
-
-### 2. Dashboard
-![Dashboard](Dashboard.png)
-
-### 3. Room Management
-![Room Management](RoomMngement.png)
-
-### 4. Customer Management
-![Customer Management](CustomerManagement.png)
-
-### 5. Reservation
-![Reservation](Reservatio.png)
-
-### 6. Check-in
-![Check-in](Check-In.png)
-
-### 7. Check-out
-![Check-out](Check-Out.png)
-
-## How to Run
-1. Install Visual Studio with C# Windows Forms support.
-2. Open `HOTEL MANAGEMENT SYSTEM.sln`.
-3. Configure the SQL Server LocalDB connection.
-4. Set up the required database tables.
-5. Build and run the application.
-
-## Project Information
-
-- Project: Hotel Management System
-- Course: B.Sc. Information Technology
-- Project Type: Academic Project
-- Developer: Vishvam Oad
-
+**Note:** These files document database structure only. They do not contain actual customer records or login passwords.
