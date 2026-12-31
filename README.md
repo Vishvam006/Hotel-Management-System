@@ -21,8 +21,27 @@ A desktop-based Hotel Management System developed using C# Windows Forms and SQL
 - Dashboard and Revenue Overview
 
 ## Application Screenshots
+
 ### 1. Login Page
-![Login Page](Screenshots/Login.png))
+![Login Page](Login.png)
+
+### 2. Dashboard
+![Dashboard](Dashboard.png)
+
+### 3. Room Management
+![Room Management](RoomMngement.png)
+
+### 4. Customer Management
+![Customer Management](CustomerManagement.png)
+
+### 5. Reservation
+![Reservation](Reservatio.png)
+
+### 6. Check-in
+![Check-in](Check-In.png)
+
+### 7. Check-out
+![Check-out](Check-Out.png)
 
 ## How to Run
 1. Install Visual Studio with C# Windows Forms support.
