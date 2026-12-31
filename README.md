@@ -20,8 +20,21 @@ A desktop-based Hotel Management System developed using C# Windows Forms and SQL
 - Check-out Management
 - Dashboard and Revenue Overview
 
-## Project Type
-B.Sc. IT Academic Project
+## Application Screenshots
+### 1. Login Page
+![Login Page](Screenshots/Login.png)
 
-## Developer
-Vishvam Oad
+## How to Run
+1. Install Visual Studio with C# Windows Forms support.
+2. Open `HOTEL MANAGEMENT SYSTEM.sln`.
+3. Configure the SQL Server LocalDB connection.
+4. Set up the required database tables.
+5. Build and run the application.
+
+## Project Information
+
+- Project: Hotel Management System
+- Course: B.Sc. Information Technology
+- Project Type: Academic Project
+- Developer: Vishvam Oad
+
